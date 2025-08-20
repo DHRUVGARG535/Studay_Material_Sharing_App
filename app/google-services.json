@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "444461974499",
+    "project_id": "sign-in-81d68",
+    "storage_bucket": "sign-in-81d68.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444461974499:android:42706b428aa48a9fb356d6",
+        "android_client_info": {
+          "package_name": "com.example.googlelogin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "444461974499-qgkbv0qchvu8vli3v2d8gfj9o56fq96u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.googlelogin",
+            "certificate_hash": "2d49a3ef3bfd1cad89264106d5a5ed0034ff9b67"
+          }
+        },
+        {
+          "client_id": "444461974499-69s55k12t4ktunu3hud2mub11oov5vv7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBu1poJFnwiUsEQ24WhbukpE4CIknlTej8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "444461974499-69s55k12t4ktunu3hud2mub11oov5vv7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
